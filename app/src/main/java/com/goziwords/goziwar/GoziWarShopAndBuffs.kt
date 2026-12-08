@@ -873,7 +873,7 @@ internal fun ShopScreen(
                                 color = Color(0xFF7DD3FC)
                             )
                             PixelText(
-                                text = "首次击败「绯月魔女」/「末阴从前」，以及无尽模式首达 20 / 50 / 100 / 150... 波各奖励 1 颗钻石！",
+                                text = "首次击败「绯月魔女」/「时渊圣女」，以及无尽模式首达 20 / 50 / 100 / 150... 波各奖励 1 颗钻石！",
                                 fontSize = 10.sp,
                                 color = c.textSecondary,
                                 shadow = false

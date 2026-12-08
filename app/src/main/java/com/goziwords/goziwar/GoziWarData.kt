@@ -786,7 +786,7 @@ internal val WAR_BOSSES = mapOf(
     ),
     "moyin" to BossDef(
         id = "moyin",
-        name = "末阴从前",
+        name = "时渊圣女",
         title = "世界2 终极Boss",
         world = 2,
         artRes = R.drawable.boss_moyin,
@@ -796,7 +796,7 @@ internal val WAR_BOSSES = mapOf(
         phaseNames = listOf("时砂初现", "千眼凝视", "时间回溯"),
         introLines = listOf("过去与未来，皆在此刻凝固。", "在沙漏与指针之间迷失吧。"),
         phaseLines = listOf("千眼凝视，时之指针转动！", "时间回溯——一切重演！"),
-        defeatLine = "末阴从前：时间……终于恢复流动了……"
+        defeatLine = "时渊圣女：时间……终于恢复流动了……"
     ),
     "dreadnought" to BossDef(
         id = "dreadnought",
@@ -825,7 +825,7 @@ internal val WAR_STAGES = listOf(
     StageDef("2-2", 2, 2, "停摆钟楼", "4 波布雷机封锁 + 时钟死神时停", 4, listOf(0, 1, 2, 4, 6, 9, 10), "clock_reaper", 100),
     StageDef("2-3", 2, 3, "浮空神殿", "5 波狙击眼与激光炮台交叉封锁", 5, listOf(0, 1, 2, 4, 5, 6, 9, 10), null, 90),
     StageDef("2-4", 2, 4, "圣光阶梯", "4 波全编队压境 + 圣光天使十字圣柱", 4, listOf(0, 1, 2, 4, 5, 6, 7, 9, 10), "holy_angel", 130),
-    StageDef("2-5", 2, 5, "星盘祭坛", "5 波终焉护卫 + 末阴从前时间回溯", 5, listOf(0, 1, 2, 4, 5, 6, 7, 9, 10), "moyin", 250)
+    StageDef("2-5", 2, 5, "星盘祭坛", "5 波终焉护卫 + 时渊圣女时间回溯", 5, listOf(0, 1, 2, 4, 5, 6, 7, 9, 10), "moyin", 250)
 )
 
 @Suppress("USELESS_CAST", "UNCHECKED_CAST")

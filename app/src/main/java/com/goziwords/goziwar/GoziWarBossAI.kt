@@ -948,7 +948,7 @@ internal fun GoziWarEngine.executeImageBossAttack(
                 5 -> { // 时间回溯: bullets reverse velocity + purple shockwave
                     timeReverseFlashTimer = 0.6f
                     triggerShake(5.5f, 0.28f)
-                    warningBanner = "末阴从前：时间回溯！"
+                    warningBanner = "时渊圣女：时间回溯！"
                     warningTimer = 1.8f
                     sayBoss("时间回溯——一切重演！")
                     val spd = 165f * d * bulletSpeedScale

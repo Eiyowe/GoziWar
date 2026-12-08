@@ -29,7 +29,7 @@
     <td align="center"><img src="app/src/main/res/drawable-nodpi/ship_kagero.png" width="76"/><br/><sub>Kagero-焦01号</sub></td>
     <td align="center"><img src="app/src/main/res/drawable-nodpi/ship_full.png" width="76"/><br/><sub>Full-全01</sub></td>
     <td align="center"><img src="app/src/main/res/drawable-nodpi/boss_crimson_witch.png" width="84"/><br/><sub>绯月魔女</sub></td>
-    <td align="center"><img src="app/src/main/res/drawable-nodpi/boss_moyin.png" width="84"/><br/><sub>末阴从前</sub></td>
+    <td align="center"><img src="app/src/main/res/drawable-nodpi/boss_moyin.png" width="84"/><br/><sub>时渊圣女</sub></td>
     <td align="center"><img src="app/src/main/res/drawable-nodpi/boss_dreadnought.png" width="110"/><br/><sub>虚空无畏战舰</sub></td>
   </tr>
 </table>
