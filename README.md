@@ -24,7 +24,7 @@
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="app/src/main/res/drawable-nodpi/ship_goziwar.png" width="76"/><br/><sub>超电磁猿王</sub></td>
+    <td align="center"><img src="app/src/main/res/drawable-nodpi/ship_goziwar.png" width="76"/><br/><sub>粉彩超电磁少女</sub></td>
     <td align="center"><img src="app/src/main/res/drawable-nodpi/ship_zheng.png" width="76"/><br/><sub>Zheng·Mk-I</sub></td>
     <td align="center"><img src="app/src/main/res/drawable-nodpi/ship_kagero.png" width="76"/><br/><sub>Kagero-焦01号</sub></td>
     <td align="center"><img src="app/src/main/res/drawable-nodpi/ship_full.png" width="76"/><br/><sub>Full-全01</sub></td>
@@ -96,7 +96,10 @@ app/src/main/java/com/goziwords/goziwar/
 
 ## 开源协议与素材声明
 
-1. **源代码**：遵循 [MIT License](LICENSE) 开源，可自由学习、修改与二次开发。
-2. **背景音乐与程序化音效 (`app/src/main/res/raw/bgm_*.mp3` 及 8-bit 音频)**：为作者个人原创/持有资产。
-3. **UI 与战斗交互音效 (`app/src/main/res/raw/sfx_*.wav`)**：采用 **CC0 (Creative Commons Zero)** 开源可商用音效。
-4. **像素美术贴图 (`app/src/main/res/drawable-nodpi/*.png`)**：由作者使用 **Gemini** 与 **GPT** 生成并手工筛选修图裁边处理，可随本开源项目公开使用与分发。
+完整版权与第三方依赖清单请参见 **[ASSETS_AND_NOTICES.md](ASSETS_AND_NOTICES.md)**：
+
+1. **源代码**：遵循 [MIT License](LICENSE) 开源，可自由学习、修改与二次开发；仓库内 `assembleRelease` 默认启用 debug 签名以便直接编译测试（正式上架分发请自行配置私有签名密钥）。
+2. **UI 与战斗交互音效 (`app/src/main/res/raw/sfx_*.wav`)**：采用 **CC0 1.0 (Public Domain)** 开源可商用音效。
+3. **背景音乐与程序化 8-bit 音效 (`bgm_*.mp3` & `GoziWarAudio.kt`)**：为作者本人持有的原创/AI 配乐资产，随项目开源运行时使用。
+4. **像素美术贴图 (`app/src/main/res/drawable-nodpi/*.png`)**：由作者使用 **Gemini** 与 **GPT** 辅助生成并手工精修裁边，随本项目开源使用；全游戏角色与Boss命名均为原创设定，无任何第三方商业素材拆包或IP授权关联。
+5. **第三方依赖**：基于 AndroidX / Jetpack Compose / Kotlin / Gson（均遵循 **Apache-2.0** 协议）。

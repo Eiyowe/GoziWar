@@ -584,7 +584,7 @@ internal val WAR_SHIP_WEAPONS = listOf(
     // Goziwar (开发者)
     ShipWeaponDef("goziwar_std", "goziwar", "电磁连射·橙焰", "三联高温飞镖，命中自动溅跳连锁电弧", "连锁雷电", PlayerShot.FLAME_DART, 0, 1.00f, 1.00f, "std"),
     ShipWeaponDef("goziwar_sig", "goziwar", "扇焰超导·五连", "五向超导炎镖全扇面清场并引动电弧", "五向电弧", PlayerShot.FLAME_DART, 100, 0.80f, 1.02f, "sig"),
-    ShipWeaponDef("goziwar_ovr", "goziwar", "超电磁金蕉轨炮", "高穿透青金电磁新月 + 高速穿甲轨炮", "超电磁轨炮", PlayerShot.EMP_RAIL_BANANA, 220, 1.26f, 1.04f, "ovr"),
+    ShipWeaponDef("goziwar_ovr", "goziwar", "粉彩超电磁轨炮", "高穿透粉金电磁新月 + 高速穿甲轨炮", "超电磁轨炮", PlayerShot.EMP_RAIL_BANANA, 220, 1.26f, 1.04f, "ovr"),
     // Neko-邱01 (开发者)
     ShipWeaponDef("neko_std", "neko", "量子蓝爪·三连", "三向蓝白猫爪配合幻影猫伴协同齐射", "幻影协同", PlayerShot.PAW_BLUE, 0, 1.00f, 1.00f, "std"),
     ShipWeaponDef("neko_sig", "neko", "灵猫追踪·瞬闪", "智能追踪粉猫爪，命中炸开小型震撼圈", "追踪震波", PlayerShot.PAW_HOMING, 120, 0.78f, 1.00f, "sig"),
