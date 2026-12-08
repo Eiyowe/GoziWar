@@ -1,0 +1,23 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# IDE & Local config
+.idea/
+*.iml
+local.properties
+.cxx/
+
+# Release / Debug binaries (distributed via GitHub Releases)
+*.apk
+*.aab
+*.ap_
+*.keystore
+*.jks
+
+# OS Junk
+.DS_Store
+Thumbs.db
+desktop.ini
